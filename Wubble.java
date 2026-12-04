@@ -12,6 +12,10 @@ public class Wubble {
       this.weight = weight;
    }
    
+   public void birthday() {
+      age++;
+   }
+   
    public String toString() {
       return name + ": " + age + ", " + personality + ", " + weight;
    }
