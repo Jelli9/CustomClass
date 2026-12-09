@@ -7,6 +7,7 @@ public class WubbleDaycare {
    private double budget;
    private int amountOfToys;
    private Wubble wubble1;
+   public static int numOfDaycares = 0;
    
    //constructors
    public WubbleDaycare(String nameOfDaycare, int numOfWubbles, boolean beenFed, double amountOfFood, double budget, int amountOfToys) {
@@ -16,6 +17,8 @@ public class WubbleDaycare {
       this.amountOfFood = amountOfFood;
       this.budget = budget;
       this.amountOfToys = amountOfToys;
+      
+      numOfDaycares++;
    }
    
    public WubbleDaycare() {
@@ -25,11 +28,15 @@ public class WubbleDaycare {
       amountOfFood = 100.0;
       budget = 300.0;
       amountOfToys = 10;
+      
+      numOfDaycares++;
    }
    //makes it easy to create a daycare and simple   
    public WubbleDaycare(String nameOfDaycare, double budget) {
       this.nameOfDaycare = nameOfDaycare;
       this.budget = budget;
+      
+      numOfDaycares++;
    }
    
    //methods
@@ -82,6 +89,13 @@ public class WubbleDaycare {
    //toString
    public String toString() {
       return nameOfDaycare + ": " + numOfWubbles + " wubbles, hungry: " + beenFed + ", " + amountOfFood + " grams of food, $" + budget + ", " + amountOfToys + " toys.";
+   }
+   
+   //static method
+   public static void daycareRegulations() {
+      System.out.println("- One care taker for eveery 15 wubbles");
+      System.out.println("- Wubbles must be supervised at all times");
+      System.out.println("- Facility must stay clean every night");
    }
 }
       
